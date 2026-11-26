@@ -1,0 +1,12 @@
+The decisions come from the FSM Legal Information System (https://www.fsmlaw.org), a project of the FSM Supreme
+Court with technical assistance from the Asian Development Bank. Its disclaimer
+(https://www.fsmlaw.org/disclaimer.htm) says the documents "are within the public domain", that its copies "are not
+to be construed as an official publication", and that its material "is intended for personal, not commercial, uses".
+Official copies are those of the courts.
+
+Changes made by Lexifina: each decision was converted to one Markdown file, with whitespace normalised; the wording
+was not changed. Neither the FSM Legal Information System nor any court endorses this repository.
+
+Lexifina's own contributions (the arrangement of the history, the commit messages and the tools) are dedicated to the
+public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
